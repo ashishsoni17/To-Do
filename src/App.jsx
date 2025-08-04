@@ -1,11 +1,10 @@
-import { useState } from 'react'
-import './App.css'
+import Todo from './components/Todo'
 
 function App() {
 
   return (
     <>
-      <h1>To-Do</h1>
+      <Todo/>
     </>
   )
 }
