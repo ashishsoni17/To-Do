@@ -1,13 +1,7 @@
 import { createSlice } from "@reduxjs/toolkit";
 
 const initialState = {
-    todo : [
-        {
-            id: 1,
-            task: "",
-            completed: false
-        }
-    ]
+    todo : []
 }
 
 const todoSlice = createSlice({
